@@ -1,3 +1,6 @@
+# NAME : PREM KUMAR S
+# REG NO : 212225060207
+
 # SIMULATION-OF-DAC
 
 ## SIMULATION OF DIGITAL TO ANALOG CONVERTERS 
@@ -12,6 +15,8 @@
 
 
 ## SIMULATION OUTPUT:
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/59f79543-ddca-494c-957f-204da5fbc8ce" />
 
 
 ## PROCEDURE:
